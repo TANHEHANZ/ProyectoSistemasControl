@@ -1,6 +1,8 @@
 import serial
 import requests
 
+import utils.transport
+import utils.session
 # Inicializa la conexión al puerto COM virtual
 ser = serial.Serial('COM7', baudrate=9600)  # Ajusta el baudrate según tu configuración
 
